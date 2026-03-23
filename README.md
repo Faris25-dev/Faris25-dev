@@ -4,7 +4,7 @@ CS student from Amman, Jordan — focused on back-end development and passionate
 
 🔨 **Currently working on:** Sharpening my Java skills & building back-end projects
 
-🛠️ **Tools & stack I use:** JavaScript, Node.js, HTML & CSS, C / C++, PHP, MySQL, Git & GitHub
+🛠️ **Tools & stack I use:** JavaScript, HTML & CSS, C / C++, PHP, MySQL, Git & GitHub
 
 🎓 **CS @ PSUT** — Class of 2027
 
